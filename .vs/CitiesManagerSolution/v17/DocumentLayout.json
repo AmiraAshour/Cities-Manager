@@ -1,0 +1,113 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\downloads\\Dot Net\\Project dot net\\CitiesManagerSolution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4A83A020-5EBD-4DCD-BEC2-907AE786A34C}|CitiesManager.WebAPI\\CitiesManager.WebAPI.csproj|d:\\downloads\\dot net\\project dot net\\citiesmanagersolution\\citiesmanager.webapi\\clientapp\\citiesangularapp\\src\\app\\services\\cities.service.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{4A83A020-5EBD-4DCD-BEC2-907AE786A34C}|CitiesManager.WebAPI\\CitiesManager.WebAPI.csproj|solutionrelative:citiesmanager.webapi\\clientapp\\citiesangularapp\\src\\app\\services\\cities.service.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A83A020-5EBD-4DCD-BEC2-907AE786A34C}|CitiesManager.WebAPI\\CitiesManager.WebAPI.csproj|d:\\downloads\\dot net\\project dot net\\citiesmanagersolution\\citiesmanager.webapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{4A83A020-5EBD-4DCD-BEC2-907AE786A34C}|CitiesManager.WebAPI\\CitiesManager.WebAPI.csproj|solutionrelative:citiesmanager.webapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A83A020-5EBD-4DCD-BEC2-907AE786A34C}|CitiesManager.WebAPI\\CitiesManager.WebAPI.csproj|d:\\downloads\\dot net\\project dot net\\citiesmanagersolution\\citiesmanager.webapi\\clientapp\\citiesangularapp\\src\\app\\services\\cities.service.spec.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{4A83A020-5EBD-4DCD-BEC2-907AE786A34C}|CitiesManager.WebAPI\\CitiesManager.WebAPI.csproj|solutionrelative:citiesmanager.webapi\\clientapp\\citiesangularapp\\src\\app\\services\\cities.service.spec.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A83A020-5EBD-4DCD-BEC2-907AE786A34C}|CitiesManager.WebAPI\\CitiesManager.WebAPI.csproj|d:\\downloads\\dot net\\project dot net\\citiesmanagersolution\\citiesmanager.webapi\\clientapp\\citiesangularapp\\src\\app\\app-routing.module.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{4A83A020-5EBD-4DCD-BEC2-907AE786A34C}|CitiesManager.WebAPI\\CitiesManager.WebAPI.csproj|solutionrelative:citiesmanager.webapi\\clientapp\\citiesangularapp\\src\\app\\app-routing.module.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A83A020-5EBD-4DCD-BEC2-907AE786A34C}|CitiesManager.WebAPI\\CitiesManager.WebAPI.csproj|d:\\downloads\\dot net\\project dot net\\citiesmanagersolution\\citiesmanager.webapi\\clientapp\\citiesangularapp\\src\\main.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{4A83A020-5EBD-4DCD-BEC2-907AE786A34C}|CitiesManager.WebAPI\\CitiesManager.WebAPI.csproj|solutionrelative:citiesmanager.webapi\\clientapp\\citiesangularapp\\src\\main.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\downloads\\Dot Net\\Project dot net\\CitiesManagerSolution\\CitiesManager.WebAPI\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "CitiesManager.WebAPI\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\downloads\\Dot Net\\Project dot net\\CitiesManagerSolution\\CitiesManager.WebAPI\\Properties\\launchSettings.json",
+              "RelativeToolTip": "CitiesManager.WebAPI\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABoAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-05-23T17:06:49.035Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "cities.service.ts",
+              "DocumentMoniker": "D:\\downloads\\Dot Net\\Project dot net\\CitiesManagerSolution\\CitiesManager.WebAPI\\ClientApp\\CitiesAngularApp\\src\\app\\services\\cities.service.ts",
+              "RelativeDocumentMoniker": "CitiesManager.WebAPI\\ClientApp\\CitiesAngularApp\\src\\app\\services\\cities.service.ts",
+              "ToolTip": "D:\\downloads\\Dot Net\\Project dot net\\CitiesManagerSolution\\CitiesManager.WebAPI\\ClientApp\\CitiesAngularApp\\src\\app\\services\\cities.service.ts",
+              "RelativeToolTip": "CitiesManager.WebAPI\\ClientApp\\CitiesAngularApp\\src\\app\\services\\cities.service.ts",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABIAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-05-23T17:06:29.282Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "cities.service.spec.ts",
+              "DocumentMoniker": "D:\\downloads\\Dot Net\\Project dot net\\CitiesManagerSolution\\CitiesManager.WebAPI\\ClientApp\\CitiesAngularApp\\src\\app\\services\\cities.service.spec.ts",
+              "RelativeDocumentMoniker": "CitiesManager.WebAPI\\ClientApp\\CitiesAngularApp\\src\\app\\services\\cities.service.spec.ts",
+              "ToolTip": "D:\\downloads\\Dot Net\\Project dot net\\CitiesManagerSolution\\CitiesManager.WebAPI\\ClientApp\\CitiesAngularApp\\src\\app\\services\\cities.service.spec.ts",
+              "RelativeToolTip": "CitiesManager.WebAPI\\ClientApp\\CitiesAngularApp\\src\\app\\services\\cities.service.spec.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-05-23T17:06:24.21Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "main.ts",
+              "DocumentMoniker": "D:\\downloads\\Dot Net\\Project dot net\\CitiesManagerSolution\\CitiesManager.WebAPI\\ClientApp\\CitiesAngularApp\\src\\main.ts",
+              "RelativeDocumentMoniker": "CitiesManager.WebAPI\\ClientApp\\CitiesAngularApp\\src\\main.ts",
+              "ToolTip": "D:\\downloads\\Dot Net\\Project dot net\\CitiesManagerSolution\\CitiesManager.WebAPI\\ClientApp\\CitiesAngularApp\\src\\main.ts",
+              "RelativeToolTip": "CitiesManager.WebAPI\\ClientApp\\CitiesAngularApp\\src\\main.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-05-23T17:05:19.629Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "app-routing.module.ts",
+              "DocumentMoniker": "D:\\downloads\\Dot Net\\Project dot net\\CitiesManagerSolution\\CitiesManager.WebAPI\\ClientApp\\CitiesAngularApp\\src\\app\\app-routing.module.ts",
+              "RelativeDocumentMoniker": "CitiesManager.WebAPI\\ClientApp\\CitiesAngularApp\\src\\app\\app-routing.module.ts",
+              "ToolTip": "D:\\downloads\\Dot Net\\Project dot net\\CitiesManagerSolution\\CitiesManager.WebAPI\\ClientApp\\CitiesAngularApp\\src\\app\\app-routing.module.ts",
+              "RelativeToolTip": "CitiesManager.WebAPI\\ClientApp\\CitiesAngularApp\\src\\app\\app-routing.module.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-05-23T17:05:08.049Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

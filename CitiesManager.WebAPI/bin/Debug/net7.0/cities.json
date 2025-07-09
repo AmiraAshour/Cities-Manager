@@ -1,0 +1,42 @@
+[
+  {
+    "CityID": "7a6c9c4e-2d2f-4bde-8f1e-8b2c9cfa7c1e",
+    "CityName": "Cairo"
+  },
+  {
+    "CityID": "3f6c1a1f-87e6-41b3-b2a0-5a6e7f11ae59",
+    "CityName": "Alexandria"
+  },
+  {
+    "CityID": "b4f3b1a7-26ad-45a7-9d2a-dbb8fdc4c5ec",
+    "CityName": "Giza"
+  },
+  {
+    "CityID": "d6f2fd15-6d01-4c4e-8bb6-cd4c6b18ec1d",
+    "CityName": "Luxor"
+  },
+  {
+    "CityID": "2e39449a-29c3-40d4-b4e1-ef4a3ae2c471",
+    "CityName": "Aswan"
+  },
+  {
+    "CityID": "06a08b23-1d91-4a26-8db5-6fa908d589d1",
+    "CityName": "Minya"
+  },
+  {
+    "CityID": "c7a12f44-19a3-4780-97e1-2ef7dfc04172",
+    "CityName": "Mansoura"
+  },
+  {
+    "CityID": "b996b6e9-444f-4fc7-a930-b69b8e84a5ec",
+    "CityName": "Fayoum"
+  },
+  {
+    "CityID": "34fcb3c1-15ef-4f44-a3a9-22f6a6e9dd1a",
+    "CityName": "Zagazig"
+  },
+  {
+    "CityID": "f3d4d316-1baf-4f14-bc87-265e7e5fc7f7",
+    "CityName": "Ismailia"
+  }
+]
