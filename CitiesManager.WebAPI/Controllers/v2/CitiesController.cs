@@ -5,36 +5,42 @@ using System.Threading.Tasks;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
-using CitiesManager.WebAPI.DatabaseContext;
-using CitiesManager.WebAPI.Model;
+using CitiesManager.Infrastructure.DatabaseContext;
+using CitiesManager.Core.Models;
 
 namespace CitiesManager.WebAPI.Controllers.v2
 {
-  [ApiVersion("2.0")]
-  public class CitiesController : CustomControllerBase
+ /// <summary>
+ /// 
+ /// </summary>
+ [ApiVersion("2.0")]
+ public class CitiesController : CustomControllerBase
+ {
+  private readonly ApplicationDbContext _context;
+
+  /// <summary>
+  /// 
+  /// </summary>
+  /// <param name="context"></param>
+  public CitiesController(ApplicationDbContext context)
   {
-    private readonly ApplicationDbContext _context;
-
-    public CitiesController(ApplicationDbContext context)
-    {
-      _context = context;
-    }
-    /// <summary>
-    /// to get list of cities (incloud city name only) from table city
-    /// </summary>
-    /// <returns>List of cities</returns>
-    // GET: api/Cities
-    [HttpGet]
-    //[Produces("application/xml")]
-    public async Task<ActionResult<IEnumerable<string?>>> GetCities()
-    {
-
-      return await _context.Cities
-        .OrderBy(x => x.CityName)
-        .Select(x => x.CityName)
-        .ToListAsync();
-    }
-
-
+   _context = context;
   }
+
+  
+  // GET: api/Cities
+  /// <summary>
+  /// To get list of cities (only city name) from 'cities' table
+  /// </summary>
+  /// <returns></returns>
+  [HttpGet]
+  public async Task<ActionResult<IEnumerable<string?>>> GetCities()
+  {
+   var cities = await _context.Cities
+    .OrderBy(temp => temp.CityName)
+    .Select(temp => temp.CityName)
+    .ToListAsync();
+   return cities;
+  }
+ }
 }
